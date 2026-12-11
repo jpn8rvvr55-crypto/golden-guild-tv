@@ -1,0 +1,1 @@
+__d(function(g,r,i,a,m,e,d){"use strict";Object.defineProperty(e,'__esModule',{value:!0}),Object.defineProperty(e,"default",{enumerable:!0,get:function(){return c}});var u=r(d[0]),t=r(d[1]),n=r(d[2]);function c(){const c=(0,u.useLocalSearchParams)(),l=Array.isArray(c.league)?c.league[0]:c.league;return(0,n.jsx)(t.LeagueScreen,{league:l??''})}},767,[1292,1324,6]);
