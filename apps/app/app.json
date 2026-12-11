@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Golden Guild",
+    "slug": "golden-guild",
+    "scheme": "goldenguild",
+    "version": "0.1.0",
+    "orientation": "default",
+    "icon": "./assets/brand/icon-1024.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#001D42",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.goldenguild.streaming",
+      "backgroundColor": "#001D42"
+    },
+    "android": {
+      "package": "com.goldenguild.streaming",
+      "backgroundColor": "#001D42",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/brand/icon-1024.png",
+        "backgroundColor": "#001D42"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/brand/favicon-48.png",
+      "backgroundColor": "#001D42"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "@react-native-tvos/config-tv",
+        {
+          "androidTVBanner": "./assets/tv/banner-400x240.png",
+          "appleTVImages": {
+            "icon": "./assets/tv/icon-1280x768.png",
+            "iconSmall": "./assets/tv/icon-400x240.png",
+            "iconSmall2x": "./assets/tv/icon-800x480.png",
+            "topShelf": "./assets/tv/shelf-1920x720.png",
+            "topShelf2x": "./assets/tv/shelf-3840x1440.png",
+            "topShelfWide": "./assets/tv/shelf-wide-2320x720.png",
+            "topShelfWide2x": "./assets/tv/shelf-wide-4640x1440.png"
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "TODO-owner-eas-project-id"
+      }
+    },
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

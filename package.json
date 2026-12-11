@@ -1,0 +1,30 @@
+{
+  "name": "golden-guild-streaming",
+  "private": true,
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "start": "npm run start -w @gg/app",
+    "web": "npm run web -w @gg/app",
+    "test": "vitest run",
+    "typecheck": "npm run typecheck -w @gg/rights -w @gg/catalog -w @gg/media-kit -w @gg/youtube -w @gg/scoreboards -w @gg/app",
+    "build": "npm run typecheck && npm run export:web -w @gg/app",
+    "android": "npm run android -w @gg/app",
+    "ios": "npm run ios -w @gg/app",
+    "prebuild:mobile": "npm run prebuild:mobile -w @gg/app",
+    "prebuild:tv": "npm run prebuild:tv -w @gg/app"
+  },
+  "overrides": {
+    "react-native": "npm:react-native-tvos@0.88.1-0"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
